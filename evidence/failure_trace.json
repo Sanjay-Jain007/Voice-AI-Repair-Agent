@@ -1,0 +1,12 @@
+{
+  "id": "01a2be43-fc9e-752a-8399-ad4932e10925",
+  "name": "Repair | duplicate slot rejection",
+  "started": "2026-12-28 20:07:36.350819+00:00",
+  "ended": "2026-12-28 20:07:36.437896+00:00",
+  "inputs": {},
+  "outputs": {
+    "output": null
+  },
+  "error": "UniqueViolation('duplicate key value violates unique constraint \"schedule_pkey\"\\nDETAIL:  Key (day, technician, slot)=(2026-12-30, A, 09:00) already exists.')\n\nTraceback (most recent call last):\n  File \"/workspace/scratch/fa3f58f69c9a/repair/demo.py\", line 57, in collision\n    store.run(\"UPDATE schedule SET technician='A',slot='09:00' WHERE visit=10\")\n  File \"/workspace/scratch/fa3f58f69c9a/repair/storage.py\", line 37, in run\n    return self.pg.execute(query, params or None)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/stack/psycopg/connection.py\", line 316, in execute\n    raise ex.with_traceback(None)\npsycopg.errors.UniqueViolation: duplicate key value violates unique constraint \"schedule_pkey\"\nDETAIL:  Key (day, technician, slot)=(2026-12-30, A, 09:00) already exists.\n",
+  "children": []
+}

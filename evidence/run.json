@@ -1,0 +1,582 @@
+{
+  "schema": "demo_c2041b36b3fa",
+  "day": "2026-12-30",
+  "postgres": "16.2",
+  "mongodb": "4.0.28",
+  "mode": "offline",
+  "initial": [
+    [
+      "A",
+      "09:00",
+      1,
+      "Mock 1",
+      "pending"
+    ],
+    [
+      "A",
+      "11:00",
+      4,
+      "Mock 4",
+      "pending"
+    ],
+    [
+      "A",
+      "14:00",
+      7,
+      "Mock 7",
+      "pending"
+    ],
+    [
+      "A",
+      "16:00",
+      10,
+      "Mock 10",
+      "pending"
+    ],
+    [
+      "B",
+      "09:00",
+      2,
+      "Mock 2",
+      "pending"
+    ],
+    [
+      "B",
+      "11:00",
+      5,
+      "Mock 5",
+      "pending"
+    ],
+    [
+      "B",
+      "14:00",
+      8,
+      "Mock 8",
+      "pending"
+    ],
+    [
+      "C",
+      "09:00",
+      3,
+      "Mock 3",
+      "pending"
+    ],
+    [
+      "C",
+      "11:00",
+      6,
+      "Mock 6",
+      "pending"
+    ],
+    [
+      "C",
+      "14:00",
+      9,
+      "Mock 9",
+      "pending"
+    ]
+  ],
+  "calls": [
+    {
+      "visit": 1,
+      "key": "7",
+      "reply": "",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "That choice is invalid. Your slot stays on hold.",
+        "Your original booking is held for review."
+      ],
+      "reason": "Invalid selection",
+      "status": "review",
+      "urgent": false,
+      "stop": false,
+      "human": true
+    },
+    {
+      "visit": 2,
+      "key": null,
+      "reply": "",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]"
+      ],
+      "reason": "No answer",
+      "status": "review",
+      "urgent": false,
+      "stop": false,
+      "human": true
+    },
+    {
+      "visit": 3,
+      "key": "1",
+      "reply": "Actually, I will not be home",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "Please give the appliance problem, nearby landmark and preferred time. / समस्या, पहचान की जगह और समय बताएं।",
+        "Actually, I will not be home",
+        "Your original booking is held for review."
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "absent": true,
+        "stop": false,
+        "unclear": false
+      },
+      "source": null,
+      "reason": "Customer unavailable after confirmation",
+      "status": "review",
+      "urgent": false,
+      "stop": false,
+      "human": true
+    },
+    {
+      "visit": 4,
+      "key": "3",
+      "reply": "Come sometime after lunch, maybe",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's check a different slot.",
+        "Please give the appliance problem, nearby landmark and preferred time. / समस्या, पहचान की जगह और समय बताएं।",
+        "Come sometime after lunch, maybe",
+        "Your original booking is held for review."
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "absent": false,
+        "stop": false,
+        "unclear": true
+      },
+      "source": null,
+      "reason": "Unclear or missing visit details",
+      "status": "review",
+      "urgent": false,
+      "stop": false,
+      "human": true
+    },
+    {
+      "visit": 5,
+      "key": "3",
+      "reply": "Washer leaking, near Library, 9 am",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's check a different slot.",
+        "Please give the appliance problem, nearby landmark and preferred time. / समस्या, पहचान की जगह और समय बताएं।",
+        "Washer leaking, near Library, 9 am",
+        "That slot is full.",
+        "Your original booking is held for review."
+      ],
+      "details": {
+        "problem": "Washer leaking",
+        "landmark": "Library",
+        "slot": "09:00",
+        "urgent": false,
+        "absent": false,
+        "stop": false,
+        "unclear": false
+      },
+      "source": null,
+      "reason": "Requested slot full",
+      "status": "review",
+      "urgent": false,
+      "stop": false,
+      "human": true
+    },
+    {
+      "visit": 6,
+      "key": "1",
+      "reply": "Burning smell from oven, near School, 11 am",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "Please give the appliance problem, nearby landmark and preferred time. / समस्या, पहचान की जगह और समय बताएं।",
+        "Burning smell from oven, near School, 11 am",
+        "Escalating immediately to a human. Routine dispatch is on hold."
+      ],
+      "details": {
+        "problem": "Burning smell from oven",
+        "landmark": "School",
+        "slot": "11:00",
+        "urgent": true,
+        "absent": false,
+        "stop": false,
+        "unclear": false
+      },
+      "source": null,
+      "reason": "Urgent appliance issue",
+      "status": "review",
+      "urgent": true,
+      "stop": false,
+      "human": true
+    },
+    {
+      "visit": 7,
+      "key": "1",
+      "reply": "Fridge is warm, near Park, 2 pm",
+      "question": "How much will the repair cost?",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "Please give the appliance problem, nearby landmark and preferred time. / समस्या, पहचान की जगह और समय बताएं।",
+        "Fridge is warm, near Park, 2 pm",
+        "How much will the repair cost?",
+        "I don't have that answer. A person will review your question.",
+        "Your original booking is held for review."
+      ],
+      "details": {
+        "problem": "Fridge is warm",
+        "landmark": "Park",
+        "slot": "14:00",
+        "urgent": false,
+        "absent": false,
+        "stop": false,
+        "unclear": false
+      },
+      "source": null,
+      "reason": "Question outside approved FAQ",
+      "status": "review",
+      "urgent": false,
+      "stop": false,
+      "human": true
+    },
+    {
+      "visit": 8,
+      "key": "Do not call me again",
+      "reply": "",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Do not call me again",
+        "We will stop calling. Your booking is unchanged."
+      ],
+      "reason": "Do not call request",
+      "status": "review",
+      "urgent": false,
+      "stop": true,
+      "human": true
+    },
+    {
+      "visit": 9,
+      "key": "2",
+      "reply": "",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "2",
+        "I will cancel the visit.",
+        "Visit cancelled."
+      ],
+      "reason": "Customer cancelled",
+      "status": "cancelled",
+      "urgent": false,
+      "stop": false,
+      "human": false
+    },
+    {
+      "visit": 10,
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, शाम 4 बजे",
+      "question": "What is the inspection fee?",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "Please give the appliance problem, nearby landmark and preferred time. / समस्या, पहचान की जगह और समय बताएं।",
+        "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, शाम 4 बजे",
+        "What is the inspection fee?",
+        "The inspection fee is INR 299. Parts and labour are separate.",
+        "Visit confirmed for 16:00."
+      ],
+      "details": {
+        "problem": "फ्रिज ठंडा नहीं हो रहा",
+        "landmark": "मंदिर",
+        "slot": "16:00",
+        "urgent": false,
+        "absent": false,
+        "stop": false,
+        "unclear": false
+      },
+      "source": "fee",
+      "reason": "Requested time matches reservation",
+      "status": "confirmed",
+      "urgent": false,
+      "stop": false,
+      "human": false
+    }
+  ],
+  "schedule": [
+    [
+      "A",
+      "09:00",
+      1,
+      "Mock 1",
+      "review"
+    ],
+    [
+      "A",
+      "11:00",
+      4,
+      "Mock 4",
+      "review"
+    ],
+    [
+      "A",
+      "14:00",
+      7,
+      "Mock 7",
+      "review"
+    ],
+    [
+      "A",
+      "16:00",
+      10,
+      "Mock 10",
+      "confirmed"
+    ],
+    [
+      "B",
+      "09:00",
+      2,
+      "Mock 2",
+      "review"
+    ],
+    [
+      "B",
+      "11:00",
+      5,
+      "Mock 5",
+      "review"
+    ],
+    [
+      "B",
+      "14:00",
+      8,
+      "Mock 8",
+      "review"
+    ],
+    [
+      "C",
+      "09:00",
+      3,
+      "Mock 3",
+      "review"
+    ],
+    [
+      "C",
+      "11:00",
+      6,
+      "Mock 6",
+      "review"
+    ],
+    [
+      "C",
+      "14:00",
+      11,
+      "Mock 11",
+      "reserved"
+    ]
+  ],
+  "handoffs": [
+    {
+      "visit": 1,
+      "reason": "Invalid selection",
+      "urgent": false
+    },
+    {
+      "visit": 2,
+      "reason": "No answer",
+      "urgent": false
+    },
+    {
+      "visit": 3,
+      "reason": "Customer unavailable after confirmation",
+      "urgent": false
+    },
+    {
+      "visit": 4,
+      "reason": "Unclear or missing visit details",
+      "urgent": false
+    },
+    {
+      "visit": 5,
+      "reason": "Requested slot full",
+      "urgent": false
+    },
+    {
+      "visit": 6,
+      "reason": "Urgent appliance issue",
+      "urgent": true
+    },
+    {
+      "visit": 7,
+      "reason": "Question outside approved FAQ",
+      "urgent": false
+    },
+    {
+      "visit": 8,
+      "reason": "Do not call request",
+      "urgent": false
+    }
+  ],
+  "example": {
+    "visit": 6,
+    "key": "1",
+    "reply": "Burning smell from oven, near School, 11 am",
+    "question": "",
+    "transcript": [
+      "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "1",
+      "Thank you for confirming.",
+      "Please give the appliance problem, nearby landmark and preferred time. / समस्या, पहचान की जगह और समय बताएं।",
+      "Burning smell from oven, near School, 11 am",
+      "Escalating immediately to a human. Routine dispatch is on hold."
+    ],
+    "details": {
+      "problem": "Burning smell from oven",
+      "landmark": "School",
+      "slot": "11:00",
+      "urgent": true,
+      "absent": false,
+      "stop": false,
+      "unclear": false
+    },
+    "source": null,
+    "reason": "Urgent appliance issue",
+    "status": "review",
+    "urgent": true,
+    "stop": false,
+    "human": true
+  },
+  "waiting": [
+    [
+      1,
+      11,
+      "reserved"
+    ],
+    [
+      2,
+      12,
+      "waiting"
+    ],
+    [
+      3,
+      13,
+      "waiting"
+    ],
+    [
+      4,
+      14,
+      "waiting"
+    ]
+  ],
+  "sql_responses": [
+    [
+      1,
+      "key",
+      "7"
+    ],
+    [
+      2,
+      "key",
+      "[no answer]"
+    ],
+    [
+      3,
+      "key",
+      "1"
+    ],
+    [
+      3,
+      "reply",
+      "Actually, I will not be home"
+    ],
+    [
+      4,
+      "key",
+      "3"
+    ],
+    [
+      4,
+      "reply",
+      "Come sometime after lunch, maybe"
+    ],
+    [
+      5,
+      "key",
+      "3"
+    ],
+    [
+      5,
+      "reply",
+      "Washer leaking, near Library, 9 am"
+    ],
+    [
+      6,
+      "key",
+      "1"
+    ],
+    [
+      6,
+      "reply",
+      "Burning smell from oven, near School, 11 am"
+    ],
+    [
+      7,
+      "key",
+      "1"
+    ],
+    [
+      7,
+      "reply",
+      "Fridge is warm, near Park, 2 pm"
+    ],
+    [
+      7,
+      "question",
+      "How much will the repair cost?"
+    ],
+    [
+      8,
+      "key",
+      "Do not call me again"
+    ],
+    [
+      9,
+      "key",
+      "2"
+    ],
+    [
+      10,
+      "key",
+      "1"
+    ],
+    [
+      10,
+      "reply",
+      "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, शाम 4 बजे"
+    ],
+    [
+      10,
+      "question",
+      "What is the inspection fee?"
+    ]
+  ]
+}

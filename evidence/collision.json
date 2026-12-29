@@ -1,0 +1,5 @@
+{
+  "expected_failure": true,
+  "sqlstate": "23505",
+  "error": "duplicate key value violates unique constraint \"schedule_pkey\"\nDETAIL:  Key (day, technician, slot)=(2026-12-30, A, 09:00) already exists."
+}

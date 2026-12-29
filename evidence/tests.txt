@@ -1,0 +1,13 @@
+test_all_eight_and_controls (test_agent.TestFlow.test_all_eight_and_controls) ... ok
+test_missing_landmark (test_agent.TestFlow.test_missing_landmark) ... ok
+test_move_and_fill (test_agent.TestFlow.test_move_and_fill) ... ok
+test_opt_out_in_reply (test_agent.TestFlow.test_opt_out_in_reply) ... ok
+test_slot_protected (test_agent.TestFlow.test_slot_protected) ... ok
+test_urgent_in_hindi (test_agent.TestFlow.test_urgent_in_hindi) ... ok
+test_labels (test_agent.TestLanguage.test_labels) ... ok
+test_retrieval (test_agent.TestLanguage.test_retrieval) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.246s
+
+OK

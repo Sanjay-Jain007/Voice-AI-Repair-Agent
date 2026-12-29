@@ -1,0 +1,6 @@
+[
+ {"id":"fee","aliases":["inspection fee","visit fee","visit charge","inspection charge","जांच शुल्क","जाँच शुल्क"],"answer":"The inspection fee is INR 299. Parts and labour are separate."},
+ {"id":"hours","aliases":["time slots","available slots","visit times","क्या समय","समय स्लॉट"],"answer":"We offer 09:00, 11:00, 14:00 and 16:00, subject to availability."},
+ {"id":"clean","aliases":["filter cleaning","filter clean","फिल्टर सफाई"],"answer":"Basic filter cleaning costs INR 150, excluding inspection."},
+ {"id":"payment","aliases":["how can i pay","payment methods","accept upi","भुगतान कैसे"],"answer":"Pay by UPI or cash after the visit."}
+]
